@@ -1,0 +1,19 @@
+name: Uzduotys
+on: push
+
+
+jobs:
+  testai:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "testai"
+  surinkimas:
+    needs: [testai]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "surinkimas"
+  diegimas:
+    needs: [surinkimas]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "diegimas"
