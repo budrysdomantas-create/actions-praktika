@@ -1,11 +1,18 @@
 #!/usr/bin/env bash
 
-git status
+# Patikrinti ar yra pakeitimu
+if [[ -z "$(git status --porcelain)" ]]; then
+  echo "Nėra pakeitimų."
+  exit 0
+fi
 
-read -p "Ar norite testi su siuo atnaujinimu (taip/ne)?" atsakymas
+# Parodyti pakeitimus
+git status
+read -r -p "Ar norite testi su siuo atnaujinimu (taip/ne)?" atsakymas
+# Patikrinti
 
 if [[ $atsakymas ==  "taip" ]]; then
-	if [[ $# -eq 0 ]]; then
+	if [[ -z $1 ]]; then
 		read -p "Iveskite norima commit zinute: " zinute
 	else
 		zinute=$1
