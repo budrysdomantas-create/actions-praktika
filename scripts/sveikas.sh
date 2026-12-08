@@ -11,3 +11,4 @@ for vardas in "$@"; do
 	kiekis=$(($kiekis+1))
 done
 echo "Pasveikinta: $kiekis"
+#
