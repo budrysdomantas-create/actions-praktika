@@ -4,8 +4,8 @@ failokelias=$1
 
 if [[ -f "$1" ]]; then
 	echo "failas yra"
-	exit
+	exit 1
 else
 	echo "Failo nera"
-	exit 1
+	exit 
 fi
