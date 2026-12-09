@@ -1,0 +1,11 @@
+name: Failo patikra
+on: push
+
+jobs:
+  patikra:
+    runs-on: ubuntu-latest
+    steps:
+      - name: atsisiuntimas
+      uses: actions/checkout@v6
+      - name: testas
+      uses: ./failai/failo-patikra-testas.sh
