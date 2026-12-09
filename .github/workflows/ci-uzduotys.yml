@@ -1,0 +1,15 @@
+name: CI
+on: push
+
+jobs:
+  skriptai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiusti repozitorija
+        uses: actions/checkout@v6
+      - name: Paleisti prekes-testas
+        run: ./prekes-testas.sh
+        working-directory: failai/prekes
+      - name: Paleisti vaisiai-testas
+        run: ./vaisiai-testas.sh
+        working-directory: failai/vaisiai
