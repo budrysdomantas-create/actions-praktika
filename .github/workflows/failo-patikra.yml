@@ -5,7 +5,7 @@ jobs:
   patikra:
     runs-on: ubuntu-latest
     steps:
-      - name: atsisiuntimas
+     - name: atsisiuntimas
       uses: actions/checkout@v6
-      - name: testas
-      uses: ./failai/failo-patikra-testas.sh
+     - name: testas
+      run: ./failai/failo-patikra-testas.sh
