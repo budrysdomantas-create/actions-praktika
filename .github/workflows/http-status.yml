@@ -6,6 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Uzkrauna repozitorijos failus
-      - uses: actions/checkout@v6
+        uses: actions/checkout@v6
+
+      - name: Leidziam testa
         run: ./http-status-testas.sh
         working-directory: failai
