@@ -1,5 +1,5 @@
 name: HTTP statuso patikra
-on: push
+on: push:
 
 jobs:
   testas:
