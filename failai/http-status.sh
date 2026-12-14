@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-if [[ "$1" == "200" ]]; then
+if [[ "$1" == "201" ]]; then
 	echo "Paslauga veikia"
 	exit 1
 else
