@@ -6,7 +6,7 @@ KLAIDA=0
 
 
 # Tikrina kai statusas teisingas
-./http-status.sh 200 | KODAS=$?
+./http-status.sh 200 >/dev/null || KODAS=$?
 
 if [[ $KODAS -eq 0 ]]; then
 	echo "200 patikra pavyko"
@@ -18,7 +18,7 @@ else
 fi
 
 # Tikrina kai statusas teisingas
-./http-status.sh 500 | KODAS=$?
+./http-status.sh 500 >/dev/null || KODAS=$?
 if [[ $KODAS -ne 1 ]]; then
 	echo "500 patikra pavyko"
 	PAVYKO=$((PAVYKO + 1))
@@ -29,3 +29,10 @@ else
 fi
 
 echo "Pavyko: $PAVYKO is $((PAVYKO + KLAIDA))"
+
+# Klaidos grazinimas
+if [[ $KLAIDA -eq 0 ]]; then
+	exit 0
+else
+	exit 1
+fi

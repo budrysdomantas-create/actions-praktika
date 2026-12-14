@@ -1,6 +1,5 @@
 name: HTTP statuso patikra
 on: push
-  pull-request:
 
 jobs:
   testas:
