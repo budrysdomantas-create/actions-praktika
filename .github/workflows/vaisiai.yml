@@ -8,6 +8,6 @@ jobs:
     - name: atsisiunciam
       uses: actions/checkout@v6
     - name: testas
-      run: ./vaisiai.sh
+      run: ./vaisiai-testas.sh
       working-directory: failai/vaisiai
 
