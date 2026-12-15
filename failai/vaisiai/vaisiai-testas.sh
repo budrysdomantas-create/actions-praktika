@@ -22,6 +22,3 @@ echo "Islaikyta $PASS / $((PASS + FAIL))"
 if [ "$FAIL" -gt 0 ]; then
         exit 1
 fi
-
-
-
