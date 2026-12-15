@@ -1,0 +1,13 @@
+name: Vaisiai
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+    - name: atsisiunciam
+      uses: actions/checkout@v6
+    - name: testas
+      run: ./vaisiai.sh
+      working-directory: failai/vaisiai
+
